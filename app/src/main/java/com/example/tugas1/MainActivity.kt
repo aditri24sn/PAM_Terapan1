@@ -59,7 +59,7 @@ fun Screen1(navController: NavHostController) {
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "Ini Screen 1",
+            text = "235150701111033",
             fontSize = 24.sp,
             modifier = Modifier.padding(bottom = 32.dp)
         )
@@ -83,7 +83,7 @@ fun Screen2(navController: NavHostController) {
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "Ini Screen 2",
+            text = "Aditri Surya Nugraha",
             fontSize = 24.sp,
             modifier = Modifier.padding(bottom = 32.dp)
         )
